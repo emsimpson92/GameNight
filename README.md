@@ -100,7 +100,7 @@ SQLite, through Node's built-in `node:sqlite`, in the file at `DATABASE_PATH` (d
 `MIGRATIONS` in [src/db.ts](src/db.ts); it runs on the next start.
 
 The file has to outlive a deploy. On Railway, attach a volume, set `DATABASE_PATH` to a file inside
-it, and set `RAILWAY_RUN_UID=0`, as volumes there are only writable by root. Run one instance only.
+it, and set `RAILWAY_RUN_UID=0`, as volumes there are only writable by root. Run one instance only, with its restart policy set to *Always*.
 
 ## Adding a command
 
