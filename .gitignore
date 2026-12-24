@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# The SQLite database
+data/
+.env
+.env.local
+*.log
+.DS_Store
